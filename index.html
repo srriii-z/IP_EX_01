@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bus Reservation System</title>
+</head>
+<body>
+
+    <h1>SRI Bus Reservation System</h1>
+
+    <!-- Bus Table -->
+    <h2>Available Buses</h2>
+    <table border="1">
+        <tr>
+            <th>Bus ID</th>
+            <th>Bus Name</th>
+            <th>Departure Time</th>
+            <th>Available Seats</th>
+        </tr>
+        <tr>
+            <td>001</td>
+            <td>Express 101</td>
+            <td>08:00 AM</td>
+            <td>30</td>
+        </tr>
+        <tr>
+            <td>002</td>
+            <td>Speedy 202</td>
+            <td>10:00 AM</td>
+            <td>25</td>
+        </tr>
+        <tr>
+            <td>003</td>
+            <td>Rapid 303</td>
+            <td>12:00 PM</td>
+            <td>40</td>
+        </tr>
+    </table>
+
+    <br>
+
+    <!-- Reservation Form -->
+    <h2>Reserve Your Seat</h2>
+    <form action="#">
+        <label for="bus">Select Bus:</label>
+        <select id="bus" name="bus">
+            <option value="001">Express 101</option>
+            <option value="002">Speedy 202</option>
+            <option value="003">Rapid 303</option>
+        </select>
+        <br><br>
+
+        <label for="name">Customer Name:</label>
+        <input type="text" id="name" name="name" required>
+        <br><br>
+
+        <label for="seats">Seats:</label>
+        <input type="number" id="seats" name="seats" min="1" required>
+        <br><br>
+
+        <input type="submit" value="Reserve">
+    </form>
+
+    <br>
+
+    <!-- Reserved Customers List -->
+    <h2>List of Reserved Customers</h2>
+    <ul>
+        <li>Sri - Bus: Express 101 - Seats: 2</li>
+        <li>Sanger- Bus: Speedy 202 - Seats: 1</li>
+        <li>Hari - Bus: Rapid 303 - Seats: 3</li>
+    </ul>
+
+    <h3>BUS IMAGES</h3>
+    <img src="bus1.jpeg">
+    <img src="bus2.jpeg">
+</body>
+</html>
